@@ -1,0 +1,5 @@
+/* Summarket — ajustes mínimos; sidebar/topbar usan style.css + sidebar-fix.css del demo */
+
+.summarket-crud-table .ibox-tools .btn {
+  margin-left: 4px;
+}

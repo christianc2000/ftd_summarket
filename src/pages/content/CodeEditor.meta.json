@@ -1,0 +1,14 @@
+{
+  "title": "Code editor",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/codemirror/codemirror.js",
+    "js/plugins/codemirror/mode/javascript/javascript.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/codemirror/codemirror.css",
+    "css/plugins/codemirror/ambiance.css"
+  ],
+  "inlineScript": "// Code goes here\r\n\r\n    // For demo purpose - animation css script\r\n    function animationHover(element, animation){\r\n        element = $(element);\r\n        element.hover(\r\n                function(){\r\n                    element.addClass('animated ' + animation);\r\n                },\r\n                function(){\r\n                    //wait for animation to finish before removing classes\r\n                    window.setTimeout( function(){\r\n                        element.removeClass('animated ' + animation);\r\n                    }, 2000);\r\n                });\r\n    }\n\n$(document).ready(function(){\r\n\r\n             var editor_one = CodeMirror.fromTextArea(document.getElementById(\"code1\"), {\r\n                 lineNumbers: true,\r\n                 matchBrackets: true,\r\n                 styleActiveLine: true,\r\n                 theme:\"ambiance\"\r\n             });\r\n\r\n             var editor_two = CodeMirror.fromTextArea(document.getElementById(\"code2\"), {\r\n                 lineNumbers: true,\r\n                 matchBrackets: true,\r\n                 styleActiveLine: true\r\n             });\r\n\r\n        });"
+}

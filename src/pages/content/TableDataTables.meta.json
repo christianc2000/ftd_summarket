@@ -1,0 +1,13 @@
+{
+  "title": "Data Tables",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/dataTables/datatables.min.js",
+    "js/plugins/dataTables/dataTables.bootstrap4.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/dataTables/datatables.min.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n            $('.dataTables-example').DataTable({\r\n                pageLength: 25,\r\n                responsive: true,\r\n                dom: '<\"html5buttons\"B>lTfgitp',\r\n                buttons: [\r\n                    { extend: 'copy'},\r\n                    {extend: 'csv'},\r\n                    {extend: 'excel', title: 'ExampleFile'},\r\n                    {extend: 'pdf', title: 'ExampleFile'},\r\n\r\n                    {extend: 'print',\r\n                     customize: function (win){\r\n                            $(win.document.body).addClass('white-bg');\r\n                            $(win.document.body).css('font-size', '10px');\r\n\r\n                            $(win.document.body).find('table')\r\n                                    .addClass('compact')\r\n                                    .css('font-size', 'inherit');\r\n                    }\r\n                    }\r\n                ]\r\n\r\n            });\r\n\r\n        });"
+}

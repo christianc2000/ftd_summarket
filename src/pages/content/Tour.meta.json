@@ -1,0 +1,12 @@
+{
+  "title": "Tour",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/bootstrapTour/bootstrap-tour.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/bootstrapTour/bootstrap-tour.min.css"
+  ],
+  "inlineScript": "$(document).ready(function (){\r\n\r\n        // Instance the tour\r\n        var tour = new Tour({\r\n            steps: [{\r\n\r\n                    element: \"#step1\",\r\n                    title: \"Title of my step\",\r\n                    content: \"Introduce new users to your product by walking them through it step by step.\",\r\n                    placement: \"top\"\r\n                },\r\n                {\r\n                    element: \"#step2\",\r\n                    title: \"Title of my step\",\r\n                    content: \"Content of my step\",\r\n                    placement: \"top\",\r\n                    backdrop: true,\r\n                    backdropContainer: '#wrapper',\r\n                    onShown: function (tour){\r\n                        $('body').addClass('tour-open')\r\n                    },\r\n                    onHidden: function (tour){\r\n                        $('body').removeClass('tour-close')\r\n                    }\r\n                },\r\n                {\r\n                    element: \"#step3\",\r\n                    title: \"Title of my step\",\r\n                    content: \"Introduce new users to your product by walking them through it step by step.\",\r\n                    placement: \"bottom\"\r\n                },\r\n                {\r\n                    element: \"#step4\",\r\n                    title: \"Title of my step\",\r\n                    content: \"Introduce new users to your product by walking them through it step by step.\",\r\n                    placement: \"top\"\r\n                }\r\n            ]});\r\n\r\n        // Initialize the tour\r\n        tour.init();\r\n\r\n        $('.startTour').click(function(){\r\n            tour.restart();\r\n\r\n            // Start the tour\r\n            // tour.start();\r\n        })\r\n\r\n    });"
+}

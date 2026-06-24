@@ -1,0 +1,11 @@
+{
+  "title": "Chart.js",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/chartJs/Chart.min.js",
+    "js/demo/chartjs-demo.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": ""
+}

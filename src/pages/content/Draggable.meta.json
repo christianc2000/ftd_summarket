@@ -1,0 +1,14 @@
+{
+  "title": "Draggable Panels",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/peity/jquery.peity.min.js",
+    "js/plugins/jquery-ui/jquery-ui.min.js",
+    "js/plugins/touchpunch/jquery.ui.touch-punch.min.js",
+    "js/plugins/iCheck/icheck.min.js",
+    "js/demo/peity-demo.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function(){\r\n             <!-- Enable portlets -->\r\n            WinMove();\r\n        });"
+}

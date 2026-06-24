@@ -1,0 +1,14 @@
+{
+  "title": "Resizeable Panels",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/peity/jquery.peity.min.js",
+    "js/plugins/jquery-ui/jquery-ui.min.js",
+    "js/plugins/touchpunch/jquery.ui.touch-punch.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/jQueryUI/jquery-ui.css"
+  ],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n            $(\".ibox\").resizable({\r\n                helper: \"ui-resizable-helper\",\r\n                grid: 20\r\n            });\r\n\r\n        });"
+}

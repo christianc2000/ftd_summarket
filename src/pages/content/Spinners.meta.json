@@ -1,0 +1,12 @@
+{
+  "title": "Spinners",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/tinycon/tinycon.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": ""
+}

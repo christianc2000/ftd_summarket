@@ -1,0 +1,11 @@
+{
+  "title": "Full Height",
+  "layout": "main",
+  "bodyClass": "fixed-sidebar no-skin-config full-height-layout",
+  "scriptSrcs": [],
+  "linkHrefs": [
+    "css/plugins/codemirror/codemirror.css",
+    "css/plugins/codemirror/ambiance.css"
+  ],
+  "inlineScript": ""
+}

@@ -1,0 +1,8 @@
+{
+  "title": "FAQ",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n            $('#loading-example-btn').click(function () {\r\n                btn = $(this);\r\n                simpleLoad(btn, true)\r\n\r\n                // Ajax example\r\n//                $.ajax().always(function () {\r\n//                    simpleLoad($(this), false)\r\n//                });\r\n\r\n                simpleLoad(btn, false)\r\n            });\r\n        });\r\n\r\n        function simpleLoad(btn, state) {\r\n            if (state) {\r\n                btn.children().addClass('fa-spin');\r\n                btn.contents().last().replaceWith(\" Loading\");\r\n            } else {\r\n                setTimeout(function () {\r\n                    btn.children().removeClass('fa-spin');\r\n                    btn.contents().last().replaceWith(\" Refresh\");\r\n                }, 2000);\r\n            }\r\n        }"
+}

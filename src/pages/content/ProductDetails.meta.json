@@ -1,0 +1,13 @@
+{
+  "title": "Product detail",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/slick/slick.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/slick/slick.css",
+    "css/plugins/slick/slick-theme.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n\r\n        $('.product-images').slick({\r\n            dots: true\r\n        });\r\n\r\n    });"
+}

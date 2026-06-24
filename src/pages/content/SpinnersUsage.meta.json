@@ -1,0 +1,10 @@
+{
+  "title": "Spinners usage",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": "$(function(){\r\n\r\n            $('#toggleSpinners').on('click', function(){\r\n\r\n                $('#ibox1').children('.ibox-content').toggleClass('sk-loading');\r\n                $('#ibox2').children('.ibox-content').toggleClass('sk-loading');\r\n\r\n            })\r\n\r\n        })"
+}

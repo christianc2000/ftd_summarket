@@ -1,0 +1,8 @@
+{
+  "title": "Panels",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n        // Add slimscroll to element\r\n        $('.scroll_content').slimscroll({\r\n            height: '200px'\r\n        })\r\n\r\n    });"
+}

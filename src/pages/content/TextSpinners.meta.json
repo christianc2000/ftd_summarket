@@ -1,0 +1,10 @@
+{
+  "title": "Text spinners",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [
+    "css/plugins/textSpinners/spinners.css"
+  ],
+  "inlineScript": ""
+}

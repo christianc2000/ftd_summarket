@@ -1,0 +1,14 @@
+{
+  "title": "Product edit",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/summernote/summernote-bs4.js",
+    "js/plugins/datapicker/bootstrap-datepicker.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/summernote/summernote-bs4.css",
+    "css/plugins/datapicker/datepicker3.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n        $('.summernote').summernote();\r\n\r\n        $('.input-group.date').datepicker({\r\n            todayBtn: \"linked\",\r\n            keyboardNavigation: false,\r\n            forceParse: false,\r\n            calendarWeeks: true,\r\n            autoclose: true\r\n        });\r\n\r\n    });"
+}

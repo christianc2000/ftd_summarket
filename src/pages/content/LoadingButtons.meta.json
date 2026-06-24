@@ -1,0 +1,14 @@
+{
+  "title": "Loading buttons",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/ladda/spin.min.js",
+    "js/plugins/ladda/ladda.min.js",
+    "js/plugins/ladda/ladda.jquery.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/ladda/ladda-themeless.min.css"
+  ],
+  "inlineScript": "$(document).ready(function (){\r\n\r\n        // Bind normal buttons\r\n        Ladda.bind( '.ladda-button',{ timeout: 2000 });\r\n\r\n        // Bind progress buttons and simulate loading progress\r\n        Ladda.bind( '.progress-demo .ladda-button',{\r\n            callback: function( instance ){\r\n                var progress = 0;\r\n                var interval = setInterval( function(){\r\n                    progress = Math.min( progress + Math.random() * 0.1, 1 );\r\n                    instance.setProgress( progress );\r\n\r\n                    if( progress === 1 ){\r\n                        instance.stop();\r\n                        clearInterval( interval );\r\n                    }\r\n                }, 200 );\r\n            }\r\n        });\r\n\r\n\r\n        var l = $( '.ladda-button-demo' ).ladda();\r\n\r\n        l.click(function(){\r\n            // Start loading\r\n            l.ladda( 'start' );\r\n\r\n            // Timeout example\r\n            // Do something in backend and then stop ladda\r\n            setTimeout(function(){\r\n                l.ladda('stop');\r\n            },12000)\r\n\r\n\r\n        });\r\n\r\n    });"
+}

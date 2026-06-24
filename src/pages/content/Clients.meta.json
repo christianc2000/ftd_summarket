@@ -1,0 +1,10 @@
+{
+  "title": "Clients",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n        $(document.body).on(\"click\",\".client-link\",function(e){\r\n            e.preventDefault()\r\n            $(\".selected .tab-pane\").removeClass('active');\r\n            $($(this).attr('href')).addClass(\"active\");\r\n        });\r\n\r\n    });"
+}

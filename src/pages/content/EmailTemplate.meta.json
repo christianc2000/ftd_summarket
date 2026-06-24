@@ -1,0 +1,10 @@
+{
+  "title": "Email templates",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/jquery-ui/jquery-ui.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": ""
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Validation",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/jquery-ui/jquery-ui.min.js",
+    "js/plugins/validate/jquery.validate.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n             $(\"#form\").validate({\r\n                 rules: {\r\n                     password: {\r\n                         required: true,\r\n                         minlength: 3\r\n                     },\r\n                     url: {\r\n                         required: true,\r\n                         url: true\r\n                     },\r\n                     number: {\r\n                         required: true,\r\n                         number: true\r\n                     },\r\n                     min: {\r\n                         required: true,\r\n                         minlength: 6\r\n                     },\r\n                     max: {\r\n                         required: true,\r\n                         maxlength: 4\r\n                     }\r\n                 }\r\n             });\r\n        });"
+}

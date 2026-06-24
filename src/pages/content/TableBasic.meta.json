@@ -1,0 +1,14 @@
+{
+  "title": "Static Tables",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/peity/jquery.peity.min.js",
+    "js/plugins/iCheck/icheck.min.js",
+    "js/demo/peity-demo.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/iCheck/custom.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n            $('.i-checks').iCheck({\r\n                checkboxClass: 'icheckbox_square-green',\r\n                radioClass: 'iradio_square-green',\r\n            });\r\n        });"
+}

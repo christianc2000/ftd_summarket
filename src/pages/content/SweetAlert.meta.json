@@ -1,0 +1,12 @@
+{
+  "title": "Sweet alert",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/sweetalert/sweetalert.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/sweetalert/sweetalert.css"
+  ],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n        $('.demo1').click(function(){\r\n            swal({\r\n                title: \"Welcome in Alerts\",\r\n                text: \"Lorem Ipsum is simply dummy text of the printing and typesetting industry.\"\r\n            });\r\n        });\r\n\r\n        $('.demo2').click(function(){\r\n            swal({\r\n                title: \"Good job!\",\r\n                text: \"You clicked the button!\",\r\n                type: \"success\"\r\n            });\r\n        });\r\n\r\n        $('.demo3').click(function () {\r\n            swal({\r\n                title: \"Are you sure?\",\r\n                text: \"You will not be able to recover this imaginary file!\",\r\n                type: \"warning\",\r\n                showCancelButton: true,\r\n                confirmButtonColor: \"#DD6B55\",\r\n                confirmButtonText: \"Yes, delete it!\",\r\n                closeOnConfirm: false\r\n            }, function () {\r\n                swal(\"Deleted!\", \"Your imaginary file has been deleted.\", \"success\");\r\n            });\r\n        });\r\n\r\n        $('.demo4').click(function () {\r\n            swal({\r\n                        title: \"Are you sure?\",\r\n                        text: \"Your will not be able to recover this imaginary file!\",\r\n                        type: \"warning\",\r\n                        showCancelButton: true,\r\n                        confirmButtonColor: \"#DD6B55\",\r\n                        confirmButtonText: \"Yes, delete it!\",\r\n                        cancelButtonText: \"No, cancel plx!\",\r\n                        closeOnConfirm: false,\r\n                        closeOnCancel: false },\r\n                    function (isConfirm) {\r\n                        if (isConfirm) {\r\n                            swal(\"Deleted!\", \"Your imaginary file has been deleted.\", \"success\");\r\n                        } else {\r\n                            swal(\"Cancelled\", \"Your imaginary file is safe :)\", \"error\");\r\n                        }\r\n                    });\r\n        });\r\n\r\n\r\n    });"
+}

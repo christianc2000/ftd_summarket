@@ -1,0 +1,50 @@
+/* Sidebar: badges, slimScroll, Inspinia nav polish */
+
+.navbar-default .nav > li > a .label {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  margin-top: 2px;
+}
+
+.navbar-default .nav > li > a .label.pull-right,
+.navbar-default .nav > li > a .pull-right.label {
+  margin-right: 0;
+  margin-left: 4px;
+}
+
+.navbar-default .nav > li > a .fa.arrow {
+  margin-top: 2px;
+}
+
+body.fixed-sidebar .navbar-static-side,
+body.canvas-menu .navbar-static-side {
+  overflow: hidden;
+}
+
+body.fixed-sidebar .sidebar-collapse,
+body.canvas-menu .sidebar-collapse {
+  overflow: hidden;
+  height: 100%;
+}
+
+body.fixed-sidebar .slimScrollDiv,
+body.canvas-menu .slimScrollDiv {
+  overflow: hidden !important;
+}
+
+body.fixed-sidebar .slimScrollBar,
+body.canvas-menu .slimScrollBar {
+  opacity: 0.4 !important;
+}
+
+body.fixed-sidebar .slimScrollRail,
+body.canvas-menu .slimScrollRail {
+  opacity: 0.2 !important;
+}
+
+/* Hide native scrollbar when slimScroll is active */
+.slimScrollDiv > .sidebar-collapse,
+.slimScrollDiv > ul#side-menu {
+  overflow: hidden !important;
+}

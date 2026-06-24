@@ -1,0 +1,13 @@
+{
+  "title": "Markdown",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/bootstrap-markdown/bootstrap-markdown.js",
+    "js/plugins/bootstrap-markdown/markdown.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/bootstrap-markdown/bootstrap-markdown.min.css"
+  ],
+  "inlineScript": ""
+}

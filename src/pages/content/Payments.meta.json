@@ -1,0 +1,10 @@
+{
+  "title": "Credit Card form",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": ""
+}

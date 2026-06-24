@@ -1,0 +1,10 @@
+{
+  "title": "Landing Page",
+  "layout": "landing",
+  "bodyClass": "landing-page no-skin-config",
+  "scriptSrcs": [
+    "js/plugins/wow/wow.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n        $('body').scrollspy({\r\n            target: '#navbar',\r\n            offset: 80\r\n        });\r\n\r\n        // Page scrolling feature\r\n        $('a.page-scroll').bind('click', function(event) {\r\n            var link = $(this);\r\n            $('html, body').stop().animate({\r\n                scrollTop: $(link.attr('href')).offset().top - 50\r\n            }, 500);\r\n            event.preventDefault();\r\n            $(\"#navbar\").collapse('hide');\r\n        });\r\n    });\r\n\r\n    var cbpAnimatedHeader = (function() {\r\n        var docElem = document.documentElement,\r\n                header = document.querySelector( '.navbar-default' ),\r\n                didScroll = false,\r\n                changeHeaderOn = 200;\r\n        function init() {\r\n            window.addEventListener( 'scroll', function( event ) {\r\n                if( !didScroll ) {\r\n                    didScroll = true;\r\n                    setTimeout( scrollPage, 250 );\r\n                }\r\n            }, false );\r\n        }\r\n        function scrollPage() {\r\n            var sy = scrollY();\r\n            if ( sy >= changeHeaderOn ) {\r\n                $(header).addClass('navbar-scroll')\r\n            }\r\n            else {\r\n                $(header).removeClass('navbar-scroll')\r\n            }\r\n            didScroll = false;\r\n        }\r\n        function scrollY() {\r\n            return window.pageYOffset || docElem.scrollTop;\r\n        }\r\n        init();\r\n\r\n    })();\r\n\r\n    // Activate WOW.js plugin for animation on scrol\r\n    new WOW().init();"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Timeline v.2",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/peity/jquery.peity.min.js",
+    "js/demo/peity-demo.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/iCheck/custom.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n            // Local script for demo purpose only\r\n            $('#lightVersion').click(function(event) {\r\n                event.preventDefault()\r\n                $('#ibox-content').removeClass('ibox-content');\r\n                $('#vertical-timeline').removeClass('dark-timeline');\r\n                $('#vertical-timeline').addClass('light-timeline');\r\n            });\r\n\r\n            $('#darkVersion').click(function(event) {\r\n                event.preventDefault()\r\n                $('#ibox-content').addClass('ibox-content');\r\n                $('#vertical-timeline').removeClass('light-timeline');\r\n                $('#vertical-timeline').addClass('dark-timeline');\r\n            });\r\n\r\n            $('#leftVersion').click(function(event) {\r\n                event.preventDefault()\r\n                $('#vertical-timeline').toggleClass('center-orientation');\r\n            });\r\n\r\n\r\n        });"
+}

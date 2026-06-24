@@ -1,0 +1,8 @@
+{
+  "title": "Off canvas menu",
+  "layout": "main",
+  "bodyClass": "canvas-menu",
+  "scriptSrcs": [],
+  "linkHrefs": [],
+  "inlineScript": "$('body.canvas-menu .sidebar-collapse').slimScroll({\r\n                        height: '100%',\r\n                        railOpacity: 0.9\r\n                    });"
+}

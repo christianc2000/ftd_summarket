@@ -1,0 +1,10 @@
+{
+  "title": "Nestable list",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/nestable/jquery.nestable.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n             var updateOutput = function (e) {\r\n                 var list = e.length ? e : $(e.target),\r\n                         output = list.data('output');\r\n                 if (window.JSON) {\r\n                     output.val(window.JSON.stringify(list.nestable('serialize')));//, null, 2));\r\n                 } else {\r\n                     output.val('JSON browser support required for this demo.');\r\n                 }\r\n             };\r\n             // activate Nestable for list 1\r\n             $('#nestable').nestable({\r\n                 group: 1\r\n             }).on('change', updateOutput);\r\n\r\n             // activate Nestable for list 2\r\n             $('#nestable2').nestable({\r\n                 group: 1\r\n             }).on('change', updateOutput);\r\n\r\n             // output initial serialised data\r\n             updateOutput($('#nestable').data('output', $('#nestable-output')));\r\n             updateOutput($('#nestable2').data('output', $('#nestable2-output')));\r\n\r\n             $('#nestable-menu').on('click', function (e) {\r\n                 var target = $(e.target),\r\n                         action = target.data('action');\r\n                 if (action === 'expand-all') {\r\n                     $('.dd').nestable('expandAll');\r\n                 }\r\n                 if (action === 'collapse-all') {\r\n                     $('.dd').nestable('collapseAll');\r\n                 }\r\n             });\r\n         });"
+}

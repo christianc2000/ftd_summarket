@@ -1,0 +1,10 @@
+{
+  "title": "Social buttons",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [],
+  "linkHrefs": [
+    "css/plugins/bootstrapSocial/bootstrap-social.css"
+  ],
+  "inlineScript": ""
+}

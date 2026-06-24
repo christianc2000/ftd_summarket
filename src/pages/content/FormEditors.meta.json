@@ -1,0 +1,12 @@
+{
+  "title": "Text Editor",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/summernote/summernote-bs4.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/summernote/summernote-bs4.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n            $('.summernote').summernote();\r\n\r\n       });"
+}

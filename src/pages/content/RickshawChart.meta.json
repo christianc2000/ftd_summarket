@@ -1,0 +1,12 @@
+{
+  "title": "Rickshaw Charts",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/rickshaw/vendor/d3.v3.js",
+    "js/plugins/rickshaw/rickshaw.min.js",
+    "js/demo/rickshaw-demo.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": ""
+}

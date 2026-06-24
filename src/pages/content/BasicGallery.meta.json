@@ -1,0 +1,12 @@
+{
+  "title": "Lightbox Gallery",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/blueimp/jquery.blueimp-gallery.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/blueimp/css/blueimp-gallery.min.css"
+  ],
+  "inlineScript": ""
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Truncate",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/dotdotdot/jquery.dotdotdot.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/ladda/ladda.min.css",
+    "css/plugins/ladda/ladda-themeless.min.css"
+  ],
+  "inlineScript": "$(document).ready(function (){\r\n\r\n        $(\".truncate\").dotdotdot({\r\n            watch: 'window'\r\n        });\r\n\r\n        $(\".truncate1\").dotdotdot({\r\n            watch: 'window',\r\n            ellipsis: ' ///...'\r\n        });\r\n\r\n        $(\".truncate2\").dotdotdot({\r\n            watch: 'window',\r\n            wrap: 'letter'\r\n        });\r\n\r\n    });"
+}

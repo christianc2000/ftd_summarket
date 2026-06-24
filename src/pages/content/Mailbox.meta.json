@@ -1,0 +1,12 @@
+{
+  "title": "Mailbox",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/iCheck/icheck.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/iCheck/custom.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n            $('.i-checks').iCheck({\r\n                checkboxClass: 'icheckbox_square-green',\r\n                radioClass: 'iradio_square-green',\r\n            });\r\n        });"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Peity Charts",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/peity/jquery.peity.min.js",
+    "js/demo/peity-demo.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": ""
+}

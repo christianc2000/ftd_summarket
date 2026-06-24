@@ -1,0 +1,10 @@
+{
+  "title": "Video",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/video/responsible-video.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).on('webkitfullscreenchange mozfullscreenchange fullscreenchange', function (e){\r\n        $('body').hasClass('fullscreen-video') ? $('body').removeClass('fullscreen-video') : $('body').addClass('fullscreen-video')\r\n    });"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Profile v.2",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/sparkline/jquery.sparkline.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function() {\r\n\r\n\r\n            $(\"#sparkline1\").sparkline([34, 43, 43, 35, 44, 32, 44, 48], {\r\n                type: 'line',\r\n                width: '100%',\r\n                height: '50',\r\n                lineColor: '#1ab394',\r\n                fillColor: \"transparent\"\r\n            });\r\n\r\n\r\n        });"
+}

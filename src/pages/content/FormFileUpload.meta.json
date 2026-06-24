@@ -1,0 +1,17 @@
+{
+  "title": "File Upload",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/jasny/jasny-bootstrap.min.js",
+    "js/plugins/dropzone/dropzone.js",
+    "js/plugins/codemirror/codemirror.js",
+    "js/plugins/codemirror/mode/xml/xml.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/dropzone/basic.css",
+    "css/plugins/dropzone/dropzone.css",
+    "css/plugins/codemirror/codemirror.css"
+  ],
+  "inlineScript": "Dropzone.options.dropzoneForm = {\r\n            paramName: \"file\", // The name that will be used to transfer the file\r\n            maxFilesize: 2, // MB\r\n            dictDefaultMessage: \"<strong>Drop files here or click to upload. </strong></br> (This is just a demo dropzone. Selected files are not actually uploaded.)\"\r\n        };\r\n\r\n        $(document).ready(function(){\r\n\r\n            var editor_one = CodeMirror.fromTextArea(document.getElementById(\"code1\"), {\r\n                lineNumbers: true,\r\n                matchBrackets: true\r\n            });\r\n\r\n            var editor_two = CodeMirror.fromTextArea(document.getElementById(\"code2\"), {\r\n                lineNumbers: true,\r\n                matchBrackets: true\r\n            });\r\n\r\n            var editor_two = CodeMirror.fromTextArea(document.getElementById(\"code3\"), {\r\n                lineNumbers: true,\r\n                matchBrackets: true\r\n            });\r\n\r\n            var editor_two = CodeMirror.fromTextArea(document.getElementById(\"code4\"), {\r\n                lineNumbers: true,\r\n                matchBrackets: true\r\n            });\r\n\r\n\r\n            $('.custom-file-input').on('change', function() {\r\n                let fileName = $(this).val().split('\\\\').pop();\r\n                $(this).next('.custom-file-label').addClass(\"selected\").html(fileName);\r\n            });\r\n\r\n       });"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Diff",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/diff_match_patch/javascript/diff_match_patch.js",
+    "js/plugins/preetyTextDiff/jquery.pretty-text-diff.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n        // Initial diff1\r\n        $(\".diff-wrapper\").prettyTextDiff({\r\n            diffContainer: \".diff1\"\r\n        });\r\n\r\n\r\n        // Initial diff2\r\n        $(\".diff-wrapper2\").prettyTextDiff({\r\n            originalContent: $('#original').val(),\r\n            changedContent: $('#changed').val(),\r\n            diffContainer: \".diff2\"\r\n        });\r\n\r\n        // Run diff on textarea change\r\n        $(\".diff-textarea\").on('change keyup', function() {\r\n            $(\".diff-wrapper2\").prettyTextDiff({\r\n                originalContent: $('#original').val(),\r\n                changedContent: $('#changed').val(),\r\n                diffContainer: \".diff2\"\r\n            });\r\n\r\n        });\r\n\r\n    });"
+}

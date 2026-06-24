@@ -1,0 +1,12 @@
+{
+  "title": "CSS Animations",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/peity/jquery.peity.min.js",
+    "js/plugins/rickshaw/vendor/d3.v3.js",
+    "js/plugins/rickshaw/rickshaw.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function() {\r\n            $('.animation_select').click( function(){\r\n                $('#animation_box').removeAttr('class').attr('class', '');\r\n                var animation = $(this).attr(\"data-animation\");\r\n                $('#animation_box').addClass('animated');\r\n                $('#animation_box').addClass(animation);\r\n                return false;\r\n            });\r\n\r\n            var graph2 = new Rickshaw.Graph( {\r\n                element: document.querySelector(\"#rickshaw_multi\"),\r\n                renderer: 'area',\r\n                stroke: true,\r\n                series: [ {\r\n                    data: [ { x: 0, y: 2 }, { x: 1, y: 5 }, { x: 2, y: 8 }, { x: 3, y: 4 }, { x: 4, y: 8 } ],\r\n                    color: '#1ab394',\r\n                    stroke: '#17997f'\r\n                }, {\r\n                    data: [ { x: 0, y: 13 }, { x: 1, y: 15 }, { x: 2, y: 17 }, { x: 3, y: 12 }, { x: 4, y: 10 } ],\r\n                    color: '#eeeeee',\r\n                    stroke: '#d7d7d7'\r\n                } ]\r\n            } );\r\n            graph2.renderer.unstack = true;\r\n            graph2.render();\r\n        });"
+}

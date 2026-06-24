@@ -1,0 +1,12 @@
+{
+  "title": "Live favicon",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/tinycon/tinycon.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n        $('#iconExample1').click(function(){\r\n\r\n            Tinycon.setBubble(1);\r\n\r\n            Tinycon.setOptions({\r\n                background: '#f03d25'\r\n            });\r\n        });\r\n\r\n        $('#iconExample2').click(function(){\r\n\r\n            Tinycon.setBubble(1000);\r\n\r\n            Tinycon.setOptions({\r\n                background: '#f03d25'\r\n            });\r\n        });\r\n\r\n        $('#iconExample3').click(function(){\r\n\r\n            Tinycon.setBubble('In');\r\n\r\n            Tinycon.setOptions({\r\n                background: '#f03d25'\r\n            });\r\n        });\r\n\r\n        $('#iconExample4').click(function(){\r\n\r\n            Tinycon.setOptions({\r\n                background: '#e0913b'\r\n            });\r\n            Tinycon.setBubble(8);\r\n\r\n        });\r\n\r\n    });"
+}

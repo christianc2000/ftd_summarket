@@ -1,0 +1,10 @@
+{
+  "title": "Autocomplete",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/typehead/bootstrap3-typeahead.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n            $('.typeahead_1').typeahead({\r\n                source: [\"item 1\",\"item 2\",\"item 3\"]\r\n            });\r\n\r\n            $.get('js/api/typehead_collection.json', function(data){\r\n                $(\".typeahead_2\").typeahead({ source:data.countries });\r\n            },'json');\r\n\r\n            $('.typeahead_3').typeahead({\r\n                source: [\r\n                    {\"name\": \"Afghanistan\", \"code\": \"AF\", \"ccn0\": \"040\"},\r\n                    {\"name\": \"Land Islands\", \"code\": \"AX\", \"ccn0\": \"050\"},\r\n                    {\"name\": \"Albania\", \"code\": \"AL\",\"ccn0\": \"060\"},\r\n                    {\"name\": \"Algeria\", \"code\": \"DZ\",\"ccn0\": \"070\"}\r\n                ]\r\n            });\r\n\r\n\r\n        });"
+}

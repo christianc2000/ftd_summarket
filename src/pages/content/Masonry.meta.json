@@ -1,0 +1,11 @@
+{
+  "title": "Masonry",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/jquery-2.1.1.js",
+    "js/plugins/masonary/masonry.pkgd.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(window).load(function() {\r\n\r\n        $('.grid').masonry({\r\n            // options\r\n            itemSelector: '.grid-item',\r\n            columnWidth: 300,\r\n            gutter: 25\r\n        });\r\n\r\n    });"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Agile board",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/jquery-ui/jquery-ui.min.js",
+    "js/plugins/touchpunch/jquery.ui.touch-punch.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n            $(\"#todo, #inprogress, #completed\").sortable({\r\n                connectWith: \".connectList\",\r\n                update: function( event, ui ) {\r\n\r\n                    var todo = $( \"#todo\" ).sortable( \"toArray\" );\r\n                    var inprogress = $( \"#inprogress\" ).sortable( \"toArray\" );\r\n                    var completed = $( \"#completed\" ).sortable( \"toArray\" );\r\n                    $('.output').html(\"ToDo: \" + window.JSON.stringify(todo) + \"<br/>\" + \"In Progress: \" + window.JSON.stringify(inprogress) + \"<br/>\" + \"Completed: \" + window.JSON.stringify(completed));\r\n                }\r\n            }).disableSelection();\r\n\r\n        });"
+}

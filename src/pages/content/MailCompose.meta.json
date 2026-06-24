@@ -1,0 +1,14 @@
+{
+  "title": "Compose email",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/iCheck/icheck.min.js",
+    "js/plugins/summernote/summernote-bs4.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/iCheck/custom.css",
+    "css/plugins/summernote/summernote-bs4.css"
+  ],
+  "inlineScript": "$(document).ready(function(){\r\n\r\n            $('.summernote').summernote();\r\n\r\n        });"
+}

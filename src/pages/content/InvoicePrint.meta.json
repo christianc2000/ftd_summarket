@@ -1,0 +1,8 @@
+{
+  "title": "Invoice Print",
+  "layout": "blank",
+  "bodyClass": "white-bg",
+  "scriptSrcs": [],
+  "linkHrefs": [],
+  "inlineScript": "window.print();"
+}

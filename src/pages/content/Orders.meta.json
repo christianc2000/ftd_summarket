@@ -1,0 +1,14 @@
+{
+  "title": "Orders",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/datapicker/bootstrap-datepicker.js",
+    "js/plugins/footable/footable.all.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/footable/footable.core.css",
+    "css/plugins/datapicker/datepicker3.css"
+  ],
+  "inlineScript": "$(document).ready(function() {\r\n\r\n            $('.footable').footable();\r\n\r\n            $('#date_added').datepicker({\r\n                todayBtn: \"linked\",\r\n                keyboardNavigation: false,\r\n                forceParse: false,\r\n                calendarWeeks: true,\r\n                autoclose: true\r\n            });\r\n\r\n            $('#date_modified').datepicker({\r\n                todayBtn: \"linked\",\r\n                keyboardNavigation: false,\r\n                forceParse: false,\r\n                calendarWeeks: true,\r\n                autoclose: true\r\n            });\r\n\r\n        });"
+}

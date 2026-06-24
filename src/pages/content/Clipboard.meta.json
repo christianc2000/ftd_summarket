@@ -1,0 +1,10 @@
+{
+  "title": "Clipboard",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/clipboard/clipboard.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function (){\r\n\r\n        new Clipboard('.btn');\r\n\r\n    });"
+}

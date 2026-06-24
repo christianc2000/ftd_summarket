@@ -1,0 +1,13 @@
+{
+  "title": "Idle timer",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/idle-timer/idle-timer.min.js",
+    "js/plugins/toastr/toastr.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/toastr/toastr.min.css"
+  ],
+  "inlineScript": "$(document).ready(function () {\r\n\r\n        // Set idle time\r\n        $( document ).idleTimer( 5000 );\r\n\r\n    });\r\n\r\n    $( document ).on( \"idle.idleTimer\", function(event, elem, obj){\r\n        toastr.options = {\r\n            \"positionClass\": \"toast-top-right\",\r\n            \"timeOut\": 8000\r\n        }\r\n\r\n        toastr.warning('You can call any function after idle timeout.','Idle time');\r\n        $('.custom-alert').fadeIn();\r\n        $('.custom-alert-active').fadeOut();\r\n\r\n    });\r\n\r\n    $( document ).on( \"active.idleTimer\", function(event, elem, obj, triggerevent){\r\n        // function you want to fire when the user becomes active again\r\n        toastr.clear();\r\n        $('.custom-alert').fadeOut();\r\n        toastr.success('Great that you decided to move a mouse.','You are back. ');\r\n\r\n\r\n\r\n    });"
+}

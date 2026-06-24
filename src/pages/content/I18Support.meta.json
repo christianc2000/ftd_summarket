@@ -1,0 +1,10 @@
+{
+  "title": "i18support",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/i18next/i18next.min.js"
+  ],
+  "linkHrefs": [],
+  "inlineScript": "$(document).ready(function (){\r\n\r\n        $.i18n.init({\r\n            resGetPath: 'locales/__lng__.json',\r\n            load: 'unspecific',\r\n            fallbackLng: false,\r\n            lng: 'en'\r\n        }, function (t){\r\n            $('.i18container').i18n();\r\n            $('#side-menu').i18n();\r\n            $('.navbar-top-links').i18n();\r\n        });\r\n\r\n        $('.set_en').on('click', function (){\r\n            i18n.setLng('en', function(){\r\n                $('.i18container').i18n();\r\n                $('#side-menu').i18n();\r\n                $('.navbar-top-links').i18n();\r\n\r\n                $('.set_en').addClass('active');\r\n                $('.set_es').removeClass('active');\r\n            });\r\n        });\r\n\r\n        $('.set_es').on('click', function (){\r\n            i18n.setLng('es', function(){\r\n                $('.i18container').i18n();\r\n                $('#side-menu').i18n();\r\n                $('.navbar-top-links').i18n();\r\n\r\n                $('.set_es').addClass('active');\r\n                $('.set_en').removeClass('active');\r\n            });\r\n        })\r\n\r\n    });"
+}

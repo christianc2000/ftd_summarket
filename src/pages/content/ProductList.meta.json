@@ -1,0 +1,12 @@
+{
+  "title": "Products list",
+  "layout": "main",
+  "bodyClass": "",
+  "scriptSrcs": [
+    "js/plugins/footable/footable.all.min.js"
+  ],
+  "linkHrefs": [
+    "css/plugins/footable/footable.core.css"
+  ],
+  "inlineScript": "$(document).ready(function() {\r\n\r\n            $('.footable').footable();\r\n\r\n        });"
+}
